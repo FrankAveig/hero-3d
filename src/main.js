@@ -322,7 +322,7 @@ loader.load(
       // --- escalas ---
       // Uno MUY grande (hero) cerca de cámara
       if (i === 0) {
-        const heroScale = 12 * 3.2
+        const heroScale = 52 * 3.2
         clone.scale.set(heroScale, heroScale, heroScale)
       } else {
         // el resto, más grande en general que antes
