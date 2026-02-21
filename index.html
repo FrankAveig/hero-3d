@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Promasacorp — Camaronera de excelencia. Del mar a tu mesa, con la máxima calidad y trazabilidad." />
+    <title>Promasacorp — Camaronera de Excelencia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <canvas id="bg"></canvas>
+
+    <div id="app">
+   
+
+      <main>
+        <section class="hero">
+          <p class="hero-badge">Camaronera de excelencia</p>
+          <h1 class="hero-title">PROMASACORP</h1>
+          <p class="hero-tagline">Del mar a tu mesa. Calidad, trazabilidad y compromiso en cada gramo.</p>
+          <div class="hero-cta">
+            <a href="#contacto" class="btn btn-primary">Contactar</a>
+            <a href="#productos" class="btn btn-ghost">Ver productos</a>
+          </div>
+        </section>
+
+    
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+    <script>
+      (function() {
+        var header = document.querySelector('.header');
+        if (header) {
+          window.addEventListener('scroll', function() {
+            header.classList.toggle('scrolled', window.scrollY > 60);
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
